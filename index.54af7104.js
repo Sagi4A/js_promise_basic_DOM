@@ -1,0 +1,2 @@
+var e=new Promise(function(e){document.querySelector(".logo").addEventListener("click",function(){e()})}),t=new Promise(function(e,t){setTimeout(function(){t(Error("Promise was rejected!"))},3e3)});function n(){var e=document.createElement("div");e.className="message",e.textContent="Promise was resolved!",document.body.appendChild(e)}function o(e){var t=document.createElement("div");t.className="message error-message",t.textContent=e.message,document.body.appendChild(t)}e.then(n).catch(o),t.then(n).catch(o);
+//# sourceMappingURL=index.54af7104.js.map
